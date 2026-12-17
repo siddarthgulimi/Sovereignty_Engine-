@@ -1,0 +1,5 @@
+node_modules/
+frontend/tsconfig.tsbuildinfo
+*.exe
+sovereignty-engine
+data/

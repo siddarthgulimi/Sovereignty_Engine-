@@ -1,0 +1,21 @@
+Sovereignty Engine Suite 3.0.0
+Copyright (c) 2026 Panacea Vista Solutions. All rights reserved.
+
+This software is provided for evaluation and internal use by the
+Sovereign Team. It is provided "as is", without warranty of any kind.
+
+What the software does on this computer
+- Runs a local web server bound to 127.0.0.1 (this computer only).
+- Stores its data in %LOCALAPPDATA%\SovereigntyEngineSuite.
+- Does not send data to the internet. It only receives the telemetry
+  you or your collectors send to it.
+
+The demo workspaces, users, cloud endpoints and third-party hosts in the
+sample data are fictional.
+
+Sovereignty findings are produced from the policies and ATAGs you
+configure. They are not legal advice; confirm your obligations under
+the DPDP Act, 2023 and sector rules with qualified counsel.
+
+(Replace this file with your organisation's licence terms before
+distributing the installer.)
